@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teachable Machine Image Classification</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+  <div class="bg-white rounded-xl shadow-lg p-8 max-w-2xl w-full text-center">
+    <!-- Header -->
+    <h1 class="text-3xl font-bold text-gray-800 mb-2"> Classifier</h1>
+    <p class="text-gray-600 mb-6">Hold a ------------ or ---------- up to the webcam to see the classification results.</p>
+    
+    <!-- Webcam and Prediction Display -->
+    <div id="webcam-container" class="mb-6 mx-auto w-full max-w-sm rounded-lg overflow-hidden border-4 border-indigo-500 shadow-md"></div>
+    <div class="text-lg font-semibold text-gray-700">
+      <div id="label-container"></div>
+    </div>
+    
+    <!-- Controls and Instructions -->
+    <div class="mt-8">
+        <button id="start-button" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-full shadow-md transition duration-300 ease-in-out transform hover:scale-105">
+            Start Webcam
+        </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
